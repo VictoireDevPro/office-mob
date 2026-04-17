@@ -1,12 +1,12 @@
-import { create } from 'zustand/index.js';
-import { persist, createJSONStorage } from 'zustand/middleware.js';
-import * as SecureStore from 'expo-secure-store';
 import {
+  clearAllAuthData,
   setAuthToken,
   setDeviceId as setDeviceIdToStore,
   setEnterpriseId as setEnterpriseIdToStore,
-  clearAllAuthData,
-} from '@/services/api/auth';
+} from "@/services/api/auth";
+import * as SecureStore from "expo-secure-store";
+import { create } from "zustand/index.js";
+import { createJSONStorage, persist } from "zustand/middleware.js";
 
 // Enterprise configuration received from server
 export interface EnterpriseConfig {
@@ -34,7 +34,7 @@ export interface CustomField {
   name: string;
   labelFr: string;
   labelEn: string;
-  type: 'text' | 'number' | 'select' | 'date' | 'phone' | 'email';
+  type: "text" | "number" | "select" | "date" | "phone" | "email";
   required: boolean;
   options?: string[];
   placeholder?: string;
@@ -63,7 +63,7 @@ export interface DeviceInfo {
   identifier: string;
   name: string;
   location: string;
-  type: 'phone' | 'tablet';
+  type: "phone" | "tablet";
 }
 
 interface AuthState {
@@ -75,7 +75,7 @@ interface AuthState {
   onboardingStep: number;
 
   // Language preference
-  language: 'fr' | 'en' | null;
+  language: "fr" | "en" | null;
 
   // Temporary access code (used during onboarding)
   pendingAccessCode: string | null;
@@ -95,9 +95,13 @@ interface AuthState {
   // Actions
   setHasHydrated: (state: boolean) => void;
   setOnboardingStep: (step: number) => void;
-  setLanguage: (language: 'fr' | 'en') => void;
+  setLanguage: (language: "fr" | "en") => void;
   setPendingAccessCode: (code: string | null) => void;
-  setDevice: (deviceId: string, deviceIdentifier: string, authToken: string) => void;
+  setDevice: (
+    deviceId: string,
+    deviceIdentifier: string,
+    authToken: string,
+  ) => void;
   setDeviceId: (deviceId: string) => void;
   setDeviceInfo: (info: DeviceInfo) => void;
   setDeviceName: (name: string) => void;
@@ -122,14 +126,14 @@ const secureStorage = {
     try {
       await SecureStore.setItemAsync(name, value);
     } catch {
-      console.error('Failed to save to secure storage');
+      console.error("Failed to save to secure storage");
     }
   },
   removeItem: async (name: string): Promise<void> => {
     try {
       await SecureStore.deleteItemAsync(name);
     } catch {
-      console.error('Failed to remove from secure storage');
+      console.error("Failed to remove from secure storage");
     }
   },
 };
@@ -220,7 +224,7 @@ export const useAuthStore = create<AuthState>()(
       },
     }),
     {
-      name: 'auth-storage',
+      name: "auth-storage",
       storage: createJSONStorage(() => secureStorage),
       // Only persist these fields (NOT _hasHydrated)
       partialize: (state) => ({
@@ -240,6 +244,6 @@ export const useAuthStore = create<AuthState>()(
         // Set hydration flag to true after storage loads
         state?.setHasHydrated(true);
       },
-    }
-  )
+    },
+  ),
 );
