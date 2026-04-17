@@ -1,0 +1,331 @@
+{
+  "common": {
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "orChoose": "ou choisir",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "confirm": "Confirmer",
+    "back": "Retour",
+    "next": "Suivant",
+    "skip": "Passer",
+    "done": "Terminé",
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "retry": "Réessayer",
+    "close": "Fermer",
+    "yes": "Oui",
+    "no": "Non",
+    "search": "Rechercher",
+    "noResults": "Aucun résultat",
+    "today": "Aujourd'hui",
+    "yesterday": "Hier",
+    "online": "En ligne",
+    "offline": "Hors ligne"
+  },
+  "onboarding": {
+    "language": {
+      "title": "Choisissez votre langue",
+      "subtitle": "Choose your language",
+      "french": "Français",
+      "english": "English"
+    },
+    "authenticate": {
+      "title": "Connexion à l'entreprise",
+      "subtitle": "Scannez le code QR ou entrez le code d'accès",
+      "scanQR": "Scanner QR",
+      "enterCode": "Entrer le code",
+      "codePlaceholder": "ENT-XXXXX-YYYY",
+      "validate": "Valider",
+      "scanning": "Scan en cours...",
+      "pointAtQR": "Pointez la caméra vers le code QR",
+      "cameraPermissionNeeded": "Accès caméra nécessaire pour scanner",
+      "cameraPermissionDenied": "Accès caméra refusé",
+      "grantPermission": "Autoriser la caméra",
+      "invalidCode": "Code invalide",
+      "expiredCode": "Code expiré",
+      "usedCode": "Code déjà utilisé",
+      "networkError": "Erreur de connexion",
+      "flashOn": "Activer le flash",
+      "flashOff": "Désactiver le flash"
+    },
+    "download": {
+      "title": "Configuration",
+      "subtitle": "Téléchargement de la configuration",
+      "connecting": "Connexion au serveur...",
+      "downloadingConfig": "Téléchargement de la configuration...",
+      "downloadingFields": "Téléchargement des champs personnalisés...",
+      "downloadingMetadata": "Téléchargement des métadonnées...",
+      "initializingDb": "Initialisation de la base de données...",
+      "complete": "Configuration terminée",
+      "error": "Erreur de téléchargement"
+    },
+    "configure": {
+      "title": "Configuration de l'appareil",
+      "subtitle": "Nommez cet appareil et assignez-lui un emplacement",
+      "deviceName": "Nom de l'appareil",
+      "deviceNamePlaceholder": "Ex: Réception Principal",
+      "deviceLocation": "Emplacement",
+      "deviceLocationPlaceholder": "Sélectionnez un emplacement",
+      "finish": "Terminer",
+      "deviceAlreadyRegistered": "Cet appareil est déjà enregistré"
+    },
+    "permissions": {
+      "title": "Autorisations",
+      "subtitle": "Autorisez l'accès pour une meilleure expérience",
+      "camera": "Caméra",
+      "cameraDesc": "Pour scanner les codes QR et capturer des photos",
+      "notifications": "Notifications",
+      "notificationsDesc": "Pour recevoir des rappels de synchronisation",
+      "allow": "Autoriser",
+      "denied": "Refusé",
+      "granted": "Autorisé",
+      "later": "Plus tard",
+      "continue": "Continuer"
+    },
+    "ready": {
+      "title": "Configuration terminée !",
+      "subtitle": "Votre appareil est prêt",
+      "enterpriseName": "Entreprise",
+      "deviceName": "Appareil",
+      "deviceLocation": "Emplacement",
+      "status": "État",
+      "features": {
+        "offline": "Fonctionne hors ligne",
+        "sync": "Synchronisation automatique",
+        "history": "Historique 7 jours"
+      },
+      "start": "Commencer"
+    }
+  },
+  "home": {
+    "title": "Nouveau visiteur",
+    "greeting": {
+      "morning": "Bonjour",
+      "afternoon": "Bon après-midi",
+      "evening": "Bonsoir"
+    },
+    "syncStatus": {
+      "synced": "Synchronisé",
+      "pending": "{{count}} en attente",
+      "syncing": "Synchronisation...",
+      "offline": "Hors ligne"
+    },
+    "form": {
+      "visitorName": "Nom du visiteur",
+      "visitorNamePlaceholder": "Entrez le nom complet",
+      "phone": "Téléphone",
+      "phonePlaceholder": "+242 06 123 4567",
+      "purpose": "Motif de la visite",
+      "purposePlaceholder": "Sélectionnez ou saisissez...",
+      "purposeCustomPlaceholder": "Ou saisissez un motif personnalisé...",
+      "floor": "Étage",
+      "floorPlaceholder": "Numéro d'étage",
+      "personVisited": "Personne visitée",
+      "personVisitedPlaceholder": "Nom de la personne",
+      "company": "Entreprise du visiteur",
+      "companyPlaceholder": "Nom de l'entreprise",
+      "submit": "Enregistrer le visiteur"
+    },
+    "success": "Visiteur enregistré avec succès",
+    "error": "Erreur lors de l'enregistrement",
+    "recentVisitors": "Visiteurs récents",
+    "todayCount": "{{count}} aujourd'hui"
+  },
+  "history": {
+    "title": "Historique des visiteurs",
+    "dateRange": {
+      "today": "Aujourd'hui",
+      "yesterday": "Hier",
+      "last7days": "7 derniers jours",
+      "custom": "Personnalisé"
+    },
+    "filters": {
+      "search": "Rechercher...",
+      "purpose": "Motif",
+      "location": "Emplacement",
+      "syncStatus": "Statut sync",
+      "all": "Tous",
+      "synced": "Synchronisés",
+      "pending": "En attente",
+      "reset": "Réinitialiser"
+    },
+    "empty": {
+      "noVisitors": "Aucun visiteur enregistré",
+      "noResults": "Aucun résultat pour '{{query}}'",
+      "noResultsDate": "Aucun visiteur le {{date}}",
+      "registerFirst": "Enregistrer un visiteur"
+    },
+    "visitor": {
+      "synced": "Synchronisé",
+      "pending": "En attente",
+      "at": "à"
+    },
+    "detail": {
+      "title": "Détails du visiteur",
+      "mainInfo": "Informations principales",
+      "visitDetails": "Détails de la visite",
+      "locationDevice": "Lieu et appareil",
+      "customFields": "Champs personnalisés",
+      "metadata": "Métadonnées",
+      "visitHistory": "Historique des visites",
+      "noValue": "Non renseigné",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "deleteConfirm": "Êtes-vous sûr de vouloir supprimer ce visiteur ?",
+      "deleteWarning": "Cette action est irréversible."
+    }
+  },
+  "sync": {
+    "title": "Synchronisation",
+    "toastSuccess": "Synchronisation réussie",
+    "toastEntries": "{{count}} entrées synchronisées",
+    "toastNoPending": "Aucune entrée en attente",
+    "status": {
+      "synced": "Synchronisé",
+      "pending": "En attente",
+      "syncing": "Synchronisation en cours...",
+      "error": "Erreur de synchronisation"
+    },
+    "lastSync": "Dernière synchronisation",
+    "never": "Jamais",
+    "ago": "il y a {{time}}",
+    "stats": {
+      "uploaded": "Envoyés",
+      "downloaded": "Reçus",
+      "errors": "Erreurs"
+    },
+    "actions": {
+      "syncNow": "Synchroniser maintenant",
+      "autoSync": "Synchronisation automatique",
+      "autoSyncOn": "Toutes les heures",
+      "autoSyncOff": "Désactivée"
+    },
+    "network": {
+      "online": "En ligne",
+      "offline": "Hors ligne",
+      "wifi": "WiFi",
+      "mobile": "Données mobiles"
+    },
+    "pendingEntries": {
+      "title": "Entrées en attente",
+      "count": "{{count}} entrées",
+      "viewAll": "Voir tout",
+      "syncAll": "Tout synchroniser"
+    },
+    "history": {
+      "title": "Historique de synchronisation",
+      "auto": "Auto",
+      "manual": "Manuel",
+      "success": "Succès",
+      "partial": "Partiel",
+      "failed": "Échec",
+      "entries": "{{count}} entrées",
+      "duration": "{{duration}}ms"
+    },
+    "storage": {
+      "title": "Stockage",
+      "used": "Utilisé",
+      "unsynced": "Non synchronisés",
+      "synced": "Synchronisés",
+      "cleanOld": "Nettoyer les anciennes données",
+      "cleanConfirm": "Supprimer les données synchronisées de plus de 7 jours ?"
+    }
+  },
+  "settings": {
+    "title": "Paramètres",
+    "sections": {
+      "enterprise": "Entreprise",
+      "device": "Appareil",
+      "preferences": "Préférences",
+      "sync": "Synchronisation",
+      "storage": "Stockage",
+      "about": "À propos",
+      "danger": "Zone de danger"
+    },
+    "enterprise": {
+      "name": "Nom",
+      "plan": "Plan",
+      "id": "ID Entreprise",
+      "notConfigured": "Non configuré"
+    },
+    "device": {
+      "name": "Nom de l'appareil",
+      "location": "Emplacement",
+      "status": "État",
+      "id": "ID Appareil",
+      "notConfigured": "Non configuré"
+    },
+    "preferences": {
+      "language": "Langue",
+      "theme": "Thème",
+      "themeSystem": "Système",
+      "themeLight": "Clair",
+      "themeDark": "Sombre",
+      "dateFormat": "Format de date",
+      "timeFormat": "Format d'heure",
+      "time24": "24 heures",
+      "time12": "12 heures"
+    },
+    "syncSettings": {
+      "autoSync": "Synchronisation automatique",
+      "frequency": "Fréquence",
+      "mobileData": "Sync sur données mobiles",
+      "mobileDataWarning": "Peut utiliser vos données cellulaires"
+    },
+    "storageSettings": {
+      "localData": "Données locales",
+      "unsynced": "Non synchronisées",
+      "cache": "Cache",
+      "clearCache": "Vider le cache",
+      "cleanData": "Nettoyer les données"
+    },
+    "about": {
+      "version": "Version",
+      "build": "Build",
+      "deviceId": "ID Appareil",
+      "terms": "Conditions d'utilisation",
+      "privacy": "Politique de confidentialité",
+      "help": "Centre d'aide",
+      "contact": "Contacter le support"
+    },
+    "danger": {
+      "deleteData": "Supprimer toutes les données",
+      "deleteDataDesc": "Supprime toutes les données locales non synchronisées",
+      "deleteDataConfirm": "Voulez-vous vraiment supprimer toutes les données ?",
+      "deleteDataWarning": "{{count}} entrées non synchronisées seront perdues.",
+      "typeToConfirm": "Tapez DELETE pour confirmer",
+      "reconfigure": "Reconfigurer l'appareil",
+      "reconfigureDesc": "Efface tout et retourne à la configuration initiale",
+      "reconfigureConfirm": "Voulez-vous vraiment reconfigurer l'appareil ?",
+      "reconfigureWarning": "Toutes les données et paramètres seront effacés.",
+      "typeConfirm": "Tapez CONFIRMER pour continuer",
+      "unsyncedWarning": "Entrées non synchronisées",
+      "unsyncedMessage": "Vous avez {{count}} entrée(s) non synchronisée(s). Ces données seront perdues si vous continuez.",
+      "continueAnyway": "Continuer quand même"
+    }
+  },
+  "errors": {
+    "required": "Ce champ est requis",
+    "invalidPhone": "Numéro de téléphone invalide",
+    "invalidEmail": "Adresse email invalide",
+    "tooShort": "Minimum {{min}} caractères",
+    "tooLong": "Maximum {{max}} caractères",
+    "networkError": "Erreur de connexion réseau",
+    "serverError": "Erreur serveur",
+    "authError": "Erreur d'authentification",
+    "storageError": "Erreur de stockage",
+    "syncError": "Erreur de synchronisation",
+    "deviceLimitReached": "Limite d'appareils atteinte ({{limit}}). Contactez l'administrateur pour passer à un plan supérieur.",
+    "unknown": "Une erreur est survenue"
+  },
+  "purposes": {
+    "meeting": "Réunion",
+    "delivery": "Livraison",
+    "maintenance": "Maintenance",
+    "visit": "Visite personnelle",
+    "interview": "Entretien",
+    "other": "Autre"
+  }
+}
